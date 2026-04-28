@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Reconocimiento</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/form.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Reconocimiento de Imagen</h2>
+
+        <form id="form" class="form">
+            <label class="file-label">
+                Selecciona una imagen
+                <input type="file" name="image" id="imageInput" required>
+            </label>
+
+            <p id="fileName" class="file-name"></p>
+
+            <button type="submit">Analizar</button>
+        </form>
+
+        <div class="result-box">
+            <h3>Resultados</h3>
+            <ul id="result"></ul>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/upload.js') }}"></script>
+</body>
+
+</html>
